@@ -40,7 +40,7 @@ function ulx.asay( calling_ply, message )
 
 	ulx.fancyLog( players, format, calling_ply, message )
 end
-local asay = ulx.command( CATEGORY_NAME, "ulx asay", ulx.asay, "@", true, true )
+local asay = ulx.command( CATEGORY_NAME, "ulx asay", ulx.asay, "*", true, true )
 asay:addParam{ type=ULib.cmds.StringArg, hint="message", ULib.cmds.takeRestOfLine }
 asay:defaultAccess( ULib.ACCESS_ALL )
 asay:help( "Send a message to currently connected admins." )
@@ -53,7 +53,7 @@ function ulx.tsay( calling_ply, message )
 		ulx.logString( string.format( "(tsay from %s) %s", calling_ply:IsValid() and calling_ply:Nick() or "Console", message ) )
 	end
 end
-local tsay = ulx.command( CATEGORY_NAME, "ulx tsay", ulx.tsay, "@@", true, true )
+local tsay = ulx.command( CATEGORY_NAME, "ulx tsay", ulx.tsay, "**", true, true )
 tsay:addParam{ type=ULib.cmds.StringArg, hint="message", ULib.cmds.takeRestOfLine }
 tsay:defaultAccess( ULib.ACCESS_ADMIN )
 tsay:help( "Send a message to everyone in the chat box." )
@@ -66,7 +66,7 @@ function ulx.csay( calling_ply, message )
 		ulx.logString( string.format( "(csay from %s) %s", calling_ply:IsValid() and calling_ply:Nick() or "Console", message ) )
 	end
 end
-local csay = ulx.command( CATEGORY_NAME, "ulx csay", ulx.csay, "@@@", true, true )
+local csay = ulx.command( CATEGORY_NAME, "ulx csay", ulx.csay, "***", true, true )
 csay:addParam{ type=ULib.cmds.StringArg, hint="message", ULib.cmds.takeRestOfLine }
 csay:defaultAccess( ULib.ACCESS_ADMIN )
 csay:help( "Send a message to everyone in the middle of their screen." )

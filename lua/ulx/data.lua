@@ -430,7 +430,7 @@ files["motd.txt"] =
 		"contents"
 		{
 			"Contact an available admin on this server and let them know."
-			"Use @ before typing a chat message to send it to admins."
+			"Use * before typing a chat message to send it to admins."
 			"If no admin is available, note the players name and the current time, then let an admin know as soon as they are available."
 		}
 	}
